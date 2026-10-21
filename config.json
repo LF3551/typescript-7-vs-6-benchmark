@@ -1,0 +1,34 @@
+{
+  "compilers": [
+    { "id": "ts6", "label": "TypeScript 6.0.3", "version": "6.0.3", "args": [] },
+    { "id": "ts7-1t", "label": "TypeScript 7.0.2 --singleThreaded", "version": "7.0.2", "args": ["--singleThreaded"] },
+    { "id": "ts7", "label": "TypeScript 7.0.2 (default)", "version": "7.0.2", "args": [] },
+    { "id": "ts71", "label": "TypeScript 7.1.0-beta", "version": "7.1.0-beta", "args": [] }
+  ],
+  "projects": [
+    {
+      "name": "type-fest",
+      "repo": "sindresorhus/type-fest",
+      "commit": "cc3e31f2cc74d729b3ea121894c1f38ef247f3d8",
+      "install": "npm install --ignore-scripts --no-audit --no-fund --legacy-peer-deps --no-package-lock",
+      "targets": [{ "name": "type-fest", "tsconfig": "tsconfig.json" }]
+    },
+    {
+      "name": "kysely",
+      "repo": "kysely-org/kysely",
+      "commit": "ac876c212cfec0e62a77cccc39c7417a13d11ab0",
+      "install": "npx --yes pnpm@12.11.2 install --ignore-scripts --frozen-lockfile --reporter=silent",
+      "targets": [{ "name": "kysely", "tsconfig": "tsconfig.json" }]
+    },
+    {
+      "name": "hono",
+      "repo": "honojs/hono",
+      "commit": "5ca49b0720755c585c9a9835f0a479ceea36fb52",
+      "install": "npx --yes pnpm@12.11.2 install --ignore-scripts --frozen-lockfile --reporter=silent",
+      "targets": [
+        { "name": "hono-src", "tsconfig": "tsconfig.build.json" },
+        { "name": "hono-src-tests", "tsconfig": "tsconfig.spec.json" }
+      ]
+    }
+  ]
+}

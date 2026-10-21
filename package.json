@@ -1,0 +1,37 @@
+{
+  "name": "typescript-7-vs-6-benchmark",
+  "version": "1.0.0",
+  "description": "Reproducible benchmark: TypeScript 7 (native Go compiler, tsgo) vs TypeScript 6 type-check speed and memory on real open-source projects.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "bench": "node scripts/bench.mjs",
+    "report": "node scripts/report.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LF3551/typescript-7-vs-6-benchmark.git"
+  },
+  "homepage": "https://www.alekseialeinikov.com/en/blog/topics/programming/typescript-7-vs-typescript-6-native-compiler-upgrade-guide",
+  "bugs": {
+    "url": "https://github.com/LF3551/typescript-7-vs-6-benchmark/issues"
+  },
+  "keywords": [
+    "typescript",
+    "typescript-7",
+    "typescript-6",
+    "tsgo",
+    "native-compiler",
+    "project-corsa",
+    "benchmark",
+    "tsc",
+    "type-checking",
+    "compiler-performance",
+    "go"
+  ]
+}

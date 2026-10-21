@@ -1,0 +1,21 @@
+name: benchmark
+
+on:
+  workflow_dispatch:
+
+jobs:
+  bench:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm run setup
+      - run: npm run bench
+      - run: npm run report | tee results/latest.md
+      - uses: actions/upload-artifact@v4
+        with:
+          name: benchmark-results
+          path: results/
