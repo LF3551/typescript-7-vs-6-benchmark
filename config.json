@@ -3,7 +3,9 @@
     { "id": "ts6", "label": "TypeScript 6.0.3", "version": "6.0.3", "args": [] },
     { "id": "ts7-1t", "label": "TypeScript 7.0.2 --singleThreaded", "version": "7.0.2", "args": ["--singleThreaded"] },
     { "id": "ts7", "label": "TypeScript 7.0.2 (default)", "version": "7.0.2", "args": [] },
-    { "id": "ts71", "label": "TypeScript 7.1.0-beta", "version": "7.1.0-beta", "args": [] }
+    { "id": "ts71", "label": "TypeScript 7.1.0-beta", "version": "7.1.0-beta", "args": [] },
+    { "id": "ts712", "label": "TypeScript 7.1.2 (default)", "version": "7.1.2", "args": [] },
+    { "id": "ts712-1t", "label": "TypeScript 7.1.2 --singleThreaded", "version": "7.1.2", "args": ["--singleThreaded"] }
   ],
   "projects": [
     {

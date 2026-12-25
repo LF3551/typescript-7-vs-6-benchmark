@@ -68,7 +68,7 @@ for (const project of config.projects) {
                 lines: Number(/Lines of TypeScript:\s+(\d+)/.exec(diag)?.[1]) || null,
             };
             results.push(row);
-            console.log(`${row.target.padEnd(15)} ${row.compiler.padEnd(7)} ${(row.medianMs / 1000).toFixed(2).padStart(7)} s  ${String(row.peakRssMb).padStart(6)} MB  ${row.errors} errors`);
+            console.log(`${row.target.padEnd(15)} ${row.compiler.padEnd(9)} ${(row.medianMs / 1000).toFixed(2).padStart(7)} s  ${String(row.peakRssMb).padStart(6)} MB  ${row.errors} errors`);
         }
     }
 }
