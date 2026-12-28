@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, code, or methodology, please cite both the repository and the engineering article below."
+title: "TypeScript 7 vs TypeScript 6: What Changed, What Breaks and How to Upgrade — Reproducible Benchmark (typescript-7-vs-6-benchmark)"
+type: software
+authors:
+  - family-names: Aleinikov
+    given-names: Aleksei
+    website: "https://www.alekseialeinikov.com"
+repository-code: "https://github.com/LF3551/typescript-7-vs-6-benchmark"
+url: "https://www.alekseialeinikov.com/en/blog/topics/programming/typescript-7-vs-typescript-6-native-compiler-upgrade-guide"
+license: MIT
+date-released: "2026-10-21"
+preferred-citation:
+  type: article
+  title: "TypeScript 7 vs TypeScript 6: What Changed, What Breaks and How to Upgrade"
+  authors:
+    - family-names: Aleinikov
+      given-names: Aleksei
+      website: "https://www.alekseialeinikov.com"
+  journal: "Aleksei Aleinikov Engineering Journal"
+  year: 2026
+  month: 10
+  url: "https://www.alekseialeinikov.com/en/blog/topics/programming/typescript-7-vs-typescript-6-native-compiler-upgrade-guide"
